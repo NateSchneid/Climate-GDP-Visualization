@@ -1,0 +1,44 @@
+.appGrid {
+  width: 100vw;
+  height: calc(100vh - 40px);
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 240px 1fr 280px;
+  gap: 8px;
+  padding: 8px;
+  background: #f5f5f5;
+}
+
+.leftCol,
+.rightCol {
+  background: #fff;
+  border: 1px solid #ccc;
+  min-height: 0;
+}
+
+.centerCol {
+  background: #fff;
+  border: 1px solid #ccc;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.rightCol {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+  padding: 8px;
+}
+
+.leftCol {
+  padding: 10px;
+}
+
+.stateView {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f5f5;
+  color: #555;
+}

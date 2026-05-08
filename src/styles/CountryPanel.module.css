@@ -1,0 +1,92 @@
+.panel {
+  position: relative;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.placeholder {
+  color: #888;
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 16px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.closeButton {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #999;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.countryTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  max-width: calc(100% - 28px);
+  color: #111;
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.statCard {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+}
+
+.statLabel {
+  font-size: 10px;
+  color: #666;
+}
+
+.statValue {
+  font-size: 17px;
+  font-weight: bold;
+  color: #111;
+  margin: 2px 0 1px;
+}
+
+.statUnit {
+  font-size: 10px;
+  color: #888;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: bold;
+  color: #444;
+  text-transform: uppercase;
+  margin: 8px 0 3px;
+  letter-spacing: 0.03em;
+}
+
+.chartSvg {
+  width: 100%;
+  display: block;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}

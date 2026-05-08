@@ -1,0 +1,45 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #fff;
+  border-bottom: 2px solid #333;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 20px;
+  z-index: 100;
+}
+
+.brand {
+  font-size: 15px;
+  font-weight: bold;
+  color: #222;
+  margin-right: 12px;
+}
+
+.links {
+  display: flex;
+  gap: 4px;
+}
+
+.link {
+  padding: 4px 10px;
+  font-size: 13px;
+  color: #333;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.active {
+  font-weight: bold;
+  color: #000;
+  border: 1px solid #333;
+  background: #eee;
+}

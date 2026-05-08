@@ -1,0 +1,94 @@
+.page {
+  width: 100vw;
+  height: calc(100vh - 40px);
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  color: #222;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid #ccc;
+  background: #fff;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #666;
+}
+
+.yearControl {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-size: 12px;
+  min-width: 180px;
+}
+
+.slider {
+  width: 180px;
+  cursor: pointer;
+}
+
+.chartArea {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  padding: 8px 10px;
+  background: #fff;
+  margin: 8px;
+  border: 1px solid #ccc;
+}
+
+.chartArea svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tooltip {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #999;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.1s;
+  z-index: 10;
+  white-space: nowrap;
+  color: #222;
+}
+
+.state {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f5f5;
+  color: #666;
+  font-family: Arial, sans-serif;
+}

@@ -1,0 +1,88 @@
+.panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #555;
+  letter-spacing: 0.04em;
+}
+
+.metricButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metricButton {
+  background: #fff;
+  color: #222;
+  border: 1px solid #ccc;
+  text-align: left;
+  padding: 6px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.metricButton:hover {
+  background: #f0f0f0;
+}
+
+.metricButtonActive {
+  background: #e8e8e8;
+  border-color: #555;
+  font-weight: bold;
+}
+
+.yearValue {
+  font-size: 20px;
+  font-weight: bold;
+  color: #111;
+}
+
+.slider {
+  width: 100%;
+  cursor: pointer;
+}
+
+.legendGradient {
+  width: 100%;
+  height: 10px;
+  border: 1px solid #ccc;
+}
+
+.legendLabels {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 11px;
+}
+
+.legendUnit {
+  font-size: 11px;
+  color: #555;
+  margin-top: -2px;
+}
+
+.metricDescription {
+  line-height: 1.5;
+  color: #555;
+  font-size: 12px;
+}
